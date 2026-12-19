@@ -36,7 +36,11 @@ void main() {
         return;
     }
 
+    // The editor passes premultiplied input; do colour math in straight RGB.
     vec3 base = source.rgb / max(alpha, 0.0001);
+
+    // Four neighbouring luminance samples create a lightweight pseudo-normal.
+    // This is deliberately one pass: no neural inference, blur pyramid or extra FBO.
     vec2 texel = max(uTexelSize, vec2(0.000001));
     float leftLuma  = sampleLuma(vTex + vec2(-texel.x, 0.0));
     float rightLuma = sampleLuma(vTex + vec2( texel.x, 0.0));
