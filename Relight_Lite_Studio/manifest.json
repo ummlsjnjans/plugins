@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "api": 1,
+  "id": "eureka.relightlite",
+  "name": "Relight Lite Studio",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": "Eureka Tools Studio",
+  "description": "A fast, single-pass 2.5D luminance relight for image and video layers.",
+  "license": "MIT",
+  "effects": ["relight_lite"]
+}
