@@ -1,0 +1,30 @@
+{
+  "id": "relight_lite",
+  "name": "Relight Lite",
+  "category": "Stilisasi",
+  "params": [
+    { "id": "amount", "label": "Relight Amount", "type": "scalar", "default": 0.8, "min": 0.0, "max": 1.0, "displayScale": 100, "group": "Lighting" },
+    { "id": "relief", "label": "Relief Detail", "type": "scalar", "default": 8.0, "min": 0.0, "max": 24.0, "decimals": 1, "group": "Lighting" },
+    { "id": "lightX", "label": "Light Horizontal", "type": "scalar", "default": -0.35, "min": -1.0, "max": 1.0, "group": "Light Position" },
+    { "id": "lightY", "label": "Light Vertical", "type": "scalar", "default": -0.45, "min": -1.0, "max": 1.0, "group": "Light Position" },
+    { "id": "lightZ", "label": "Light Height", "type": "scalar", "default": 1.1, "min": 0.2, "max": 3.0, "group": "Light Position" },
+    { "id": "intensity", "label": "Intensity", "type": "scalar", "default": 1.15, "min": 0.0, "max": 2.5, "group": "Lighting" },
+    { "id": "ambient", "label": "Ambient Fill", "type": "scalar", "default": 0.42, "min": 0.0, "max": 1.0, "displayScale": 100, "group": "Lighting" },
+    { "id": "specular", "label": "Specular", "type": "scalar", "default": 0.18, "min": 0.0, "max": 1.0, "displayScale": 100, "group": "Finish" },
+    { "id": "gloss", "label": "Gloss", "type": "scalar", "default": 0.38, "min": 0.0, "max": 1.0, "displayScale": 100, "group": "Finish" },
+    { "id": "rim", "label": "Rim Light", "type": "scalar", "default": 0.12, "min": 0.0, "max": 1.0, "displayScale": 100, "group": "Finish" },
+    { "id": "lightR", "label": "Light Red", "type": "scalar", "default": 1.0, "min": 0.0, "max": 1.0, "group": "Light Color" },
+    { "id": "lightG", "label": "Light Green", "type": "scalar", "default": 0.88, "min": 0.0, "max": 1.0, "group": "Light Color" },
+    { "id": "lightB", "label": "Light Blue", "type": "scalar", "default": 0.72, "min": 0.0, "max": 1.0, "group": "Light Color" }
+  ],
+  "colors": [ { "label": "Light Color", "r": "lightR", "g": "lightG", "b": "lightB" } ],
+  "newInstanceValues": { "amount": 0.8, "relief": 8.0, "intensity": 1.15, "ambient": 0.42 },
+  "thumbnailValues": { "amount": 0.9, "relief": 12.0, "intensity": 1.5, "ambient": 0.28 },
+  "thumbnailStyle": "split",
+  "presets": [
+    { "id": "soft", "label": "Soft Studio", "values": { "amount": 0.7, "relief": 5.0, "intensity": 0.8, "ambient": 0.62, "specular": 0.08, "rim": 0.05 } },
+    { "id": "dramatic", "label": "Dramatic", "values": { "amount": 0.95, "relief": 13.0, "intensity": 1.8, "ambient": 0.18, "specular": 0.28, "rim": 0.25 } },
+    { "id": "warm", "label": "Warm Window", "values": { "amount": 0.85, "relief": 9.0, "intensity": 1.35, "ambient": 0.38, "lightR": 1.0, "lightG": 0.68, "lightB": 0.38, "rim": 0.16 } }
+  ],
+  "passes": [ { "shader": "pass0.frag", "scale": 1.0 } ]
+}
