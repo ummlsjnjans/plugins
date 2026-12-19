@@ -29,5 +29,3 @@ The effect uses one pass and five texture reads per output pixel (centre + four 
 - `effects/relight_lite/effect.json` — UI controls and presets
 - `effects/relight_lite/pass0.frag` — GLSL ES 1.00 fragment shader
 - `LICENSE.txt` — MIT license
-- `build_plugin.py` — reproducible package builder and schema checks
-- `validate_gl.py` — headless GLES2 compile/link check
